@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive pricing component</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon-32x32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">    
+<link rel="stylesheet" href="mystyles.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="container-fluid">
+        <h1 class="lead">Simple, traffic-based pricing</h1>
+        <div class="wrapper-paragraph">
+        <p class="paragraph">Sign-up for our 30-day trial. No credit card required.</p>
+        </div>
+    </div>
+    </header>
+    <main class="container">
+        <div class="container-mobile">
+        <section class="section">
+            <h2 class="heading">100K Pageviews</h2>
+            <h3 class="text-secondary"><span>$16.00</span></h3>
+        </section>
+        <div class="slider-range">
+            <input type="range" id="range" name="range" value="50" min="0" max="100">
+        </div>
+        </div>
+        <div class="container-toggle">
+            <label class="text-heading" for="checkbox">Monthly Billing</label>
+            <input type="checkbox" id="checkbox" name="checkbox">
+            <span class="toggle-circle"></span>
+            <label class="text-heading">Yearly Billing</label>
+            <p class="discount-table">25% discount</p>
+        </div>
+        <hr>
+        <div class="container-footer">
+            <ul class="list">
+               <li><img src="images/icon-check.svg" alt="Image with a blue tick"> <p class="text-heading">Unlimited websites</p></li>
+               <li><img src="images/icon-check.svg" alt="Image with a blue tick"><p class="text-heading">100% data ownership</p></li>
+               <li><img src="images/icon-check.svg" alt="Image with a blue tick"><p class="text-heading">Email reports</p></li>
+            </ul>
+            <button type="button" class="btn-danger">Start my trial</button>
+        </div>
+    </main>
+</body>
+</html>
